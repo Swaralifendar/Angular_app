@@ -1,0 +1,12 @@
+<!-- <p>login-status works!</p> -->
+<div class="login-box">
+  <p *ngIf="isLoggedIn; else loggedOut">Welcome, User!</p>
+
+  <ng-template #loggedOut>
+    <p>Please log in</p>
+  </ng-template>
+
+  <!-- <button (click)="toggleLogin()">
+    {{ isLoggedIn ? 'Logout' : 'Login' }}
+  </button> -->
+</div>
